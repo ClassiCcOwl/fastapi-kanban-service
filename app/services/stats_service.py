@@ -10,10 +10,8 @@ from app.core.exceptions import NotFoundException, PermissionDenied
 from app.models import (
     Activity,
     Board,
-    Card,
     CardAssignment,
     ChecklistItem,
-    Column,
     Comment,
     Label,
     OrgMember,

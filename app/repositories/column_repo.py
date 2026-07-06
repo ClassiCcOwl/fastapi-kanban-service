@@ -1,3 +1,4 @@
+import uuid
 from typing import List, Optional
 
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -6,7 +7,6 @@ from sqlmodel import select
 
 from app.models.column import Column
 from app.repositories.base import BaseRepository
-import uuid
 
 
 class ColumnRepository(BaseRepository[Column]):

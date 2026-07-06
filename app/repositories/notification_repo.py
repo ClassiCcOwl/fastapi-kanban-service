@@ -133,7 +133,9 @@ class NotificationRepository(BaseRepository[Notification]):
         result = await self.session.execute(stmt)
         return len(result.scalars().all())
 
-    async def get_most_recent(self, user_id: uuid.UUID, limit: int = 5) -> List[Notification]:
+    async def get_most_recent(
+        self, user_id: uuid.UUID, limit: int = 5
+    ) -> List[Notification]:
         """
         Get the most recent notifications for a user.
         """

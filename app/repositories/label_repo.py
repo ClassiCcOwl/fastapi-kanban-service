@@ -1,3 +1,4 @@
+import uuid
 from typing import List, Optional
 
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -5,7 +6,6 @@ from sqlmodel import select
 
 from app.models.label import Label
 from app.repositories.base import BaseRepository
-import uuid
 
 
 class LabelRepository(BaseRepository[Label]):

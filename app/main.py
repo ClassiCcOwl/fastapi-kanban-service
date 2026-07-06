@@ -17,7 +17,6 @@ from app.routers import (
 )
 from app.websockets.handlers import router as ws_router
 
-
 app = FastAPI(
     title="Team Task Board API",
     version="1.0.0",

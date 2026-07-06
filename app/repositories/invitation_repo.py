@@ -1,3 +1,4 @@
+import uuid
 from datetime import datetime, timezone
 from typing import List, Optional
 
@@ -6,7 +7,6 @@ from sqlmodel import select
 
 from app.models.invitation import Invitation
 from app.repositories.base import BaseRepository
-import uuid
 
 
 class InvitationRepository(BaseRepository[Invitation]):
