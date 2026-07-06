@@ -1,0 +1,32 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Kanban task management platform with real-time collaboration"
+authors = [{name = "Mohammad Khavari", email = "khavari.mkh@gmail.com"}]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.18.5",
+    "asyncpg>=0.31.0",
+    "celery>=5.6.3",
+    "fastapi-mail>=1.6.5",
+    "fastapi[standard]>=0.139.0",
+    "fractional-indexing>=0.1.3",
+    "httpx>=0.28.1",
+    "passlib>=1.7.4",
+    "pydantic-settings>=2.14.2",
+    "pyjwt>=2.13.0",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "pytest-cov>=7.1.0",
+    "redis>=8.0.1",
+    "slowapi>=0.1.10",
+    "sqlmodel>=0.0.39",
+]
+
+
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+asyncio_default_test_loop_scope = "session"
+asyncio_default_fixture_loop_scope = "session"
